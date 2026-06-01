@@ -1,0 +1,7 @@
+Stock Portfolio Summary
+-----------------------
+AAPL: 15.0 shares @ $150.00 = $2250.00
+MSFT: 20.0 shares @ $300.00 = $6000.00
+AMZN: 10.0 shares @ $100.00 = $1000.00
+
+Total Investment Value: $9250.00
